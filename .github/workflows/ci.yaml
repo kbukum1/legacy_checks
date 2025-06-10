@@ -36,7 +36,7 @@ jobs:
           set-safe-directory: true
       - name: 🐦 Set up Flutter
         id: flutter
-        uses: subosito/flutter-action@f2c4f6686ca8e8d6e6d0f28410eeef506ed66aff # v2.18.0
+        uses: subosito/flutter-action@395322a6cded4e9ed503aebd4cc1965625f8e59a # v2.20.0
         with:
           flutter-version-file: pubspec.yaml
           cache: true
@@ -64,7 +64,7 @@ jobs:
           set-safe-directory: true
       - name: 🐦 Set up Flutter
         id: flutter
-        uses: subosito/flutter-action@f2c4f6686ca8e8d6e6d0f28410eeef506ed66aff # v2.18.0
+        uses: subosito/flutter-action@395322a6cded4e9ed503aebd4cc1965625f8e59a # v2.20.0
         with:
           flutter-version-file: pubspec.yaml
           cache: true
@@ -99,7 +99,7 @@ jobs:
           set-safe-directory: true
       - name: 🐦 Set up Flutter
         id: flutter
-        uses: subosito/flutter-action@f2c4f6686ca8e8d6e6d0f28410eeef506ed66aff # v2.18.0
+        uses: subosito/flutter-action@395322a6cded4e9ed503aebd4cc1965625f8e59a # v2.20.0
         with:
           flutter-version-file: pubspec.yaml
           cache: true
@@ -123,7 +123,7 @@ jobs:
           set-safe-directory: true
       - name: 🐦 Set up Flutter
         id: flutter
-        uses: subosito/flutter-action@f2c4f6686ca8e8d6e6d0f28410eeef506ed66aff # v2.18.0
+        uses: subosito/flutter-action@395322a6cded4e9ed503aebd4cc1965625f8e59a # v2.20.0
         with:
           flutter-version-file: pubspec.yaml
           cache: true
@@ -151,7 +151,7 @@ jobs:
           set-safe-directory: true
       - name: 🐦 Set up Flutter
         id: flutter
-        uses: subosito/flutter-action@f2c4f6686ca8e8d6e6d0f28410eeef506ed66aff # v2.18.0
+        uses: subosito/flutter-action@395322a6cded4e9ed503aebd4cc1965625f8e59a # v2.20.0
         with:
           flutter-version-file: pubspec.yaml
           cache: true
