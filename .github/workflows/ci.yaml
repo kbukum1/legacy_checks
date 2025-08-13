@@ -177,7 +177,7 @@ jobs:
           set-safe-directory: true
 
       - name: 🪄 Spell Check Repo
-        uses: crate-ci/typos@72f3776b6edc3a10a567b8e43fd0524b2a3f1419 # v1.30.1
+        uses: crate-ci/typos@a67079b4ae32e18c3f53d75368c52ce53b5fb56b # v1.35.4
 
   link-check:
     name: Check Links
